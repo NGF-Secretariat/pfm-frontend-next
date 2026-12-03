@@ -1,5 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import budgetService from "../../service/budgetService";
+
+export const metadata: Metadata = {
+    title: "State Explorer — Nigerian States Budgets & Expenditure",
+    description:
+        "Browse individual fiscal profiles, approved budgets, actual expenditure, and revenue performance for all 36 Nigerian states and the FCT.",
+    alternates: {
+        canonical: "/state-explorer/",
+    },
+    openGraph: {
+        title: "State Explorer — Nigerian States Budgets & Expenditure",
+        description:
+            "Browse individual fiscal profiles, approved budgets, actual expenditure, and revenue performance for all 36 Nigerian states and the FCT.",
+        url: "/state-explorer/",
+    },
+};
 
 interface StateProfile {
     id: number;
