@@ -4,6 +4,7 @@ import Topbar from "../components/Topbar";
 import Footer from "../components/Footer";
 import ToastProvider from "../components/ToastProvider";
 import TrafficTracker from "../components/TrafficTracker";
+import Chatbot from "../components/Chatbot";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -53,6 +54,7 @@ export default function RootLayout({
         <TrafficTracker />
         <main className="font-geistMono min-h-screen">
           {children}
+          <Chatbot />
         </main>
         <Footer />
         <ToastProvider />
