@@ -31,7 +31,15 @@ const Footer = () => {
             <div className="mx-auto px-8 pb-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
                 <div>
                     <div className="flex items-center gap-3 mb-4">
-                        <Image src="/ngf-logo.png" alt="NGF Logo" width={100} height={100} loading="lazy" />
+                        <Image
+                            src="/ngf-logo.png"
+                            alt="NGF Logo"
+                            width={100}
+                            height={71}
+                            style={{ height: "auto" }}
+                            className="h-auto object-contain"
+                            loading="lazy"
+                        />
                         <div>
                             {/* <p className="text-xs font-bold text-white leading-tight">Nigeria Governors' Forum</p> */}
                             <p className="text-sm text-[#5DCAA5] pt-2">Public Finance Database</p>

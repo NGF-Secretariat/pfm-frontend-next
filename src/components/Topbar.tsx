@@ -68,10 +68,11 @@ export default function Topbar() {
           <div className="flex items-center gap-2 pt-4" onClick={() => router.replace('/')}>
             <Image
               src="/ngf-logo.png"
-              alt="Logo"
-              width={220}
-              height={220}
+              alt="NGF Logo"
+              width={208}
+              height={147}
               priority
+              style={{ height: "auto" }}
               className="w-52 h-auto object-contain"
             />
 
@@ -248,10 +249,11 @@ export default function Topbar() {
             {/* Logo */}
             <Image
               src="/ngf-logo.png"
-              alt="Logo"
-              width={100}
-              height={100}
+              alt="NGF Logo"
+              width={88}
+              height={62}
               priority
+              style={{ height: "auto" }}
               className="w-22 h-auto object-contain"
             />
 
